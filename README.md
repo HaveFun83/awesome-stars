@@ -2192,6 +2192,7 @@
 
 ## others 
 
+- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) - A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
 - [snyk/parlay](https://github.com/snyk/parlay) - Enrich SBOMs with data from third party services
 - [calibrain/shelfmark](https://github.com/calibrain/shelfmark) - 
 - [nkpng2k/openshift-secrets-management-demos](https://github.com/nkpng2k/openshift-secrets-management-demos) - Repository for demos using OpenShift secrets management tools
